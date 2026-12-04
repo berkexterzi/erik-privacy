@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Erik – Kullanım Koşulları / Terms of Service</title>
+  <style>
+    :root {
+      --accent: #e53935;
+      --bg: #0f0f0f;
+      --surface: #1a1a1a;
+      --text: #e0e0e0;
+      --muted: #9e9e9e;
+      --border: #2a2a2a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 24px 0;
+      text-align: center;
+    }
+    header h1 { font-size: 1.8rem; color: #fff; }
+    header h1 span { color: var(--accent); }
+    header p { color: var(--muted); margin-top: 4px; font-size: 0.9rem; }
+    .lang-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      padding: 20px 0;
+      position: sticky;
+      top: 0;
+      background: var(--bg);
+      z-index: 10;
+      border-bottom: 1px solid var(--border);
+    }
+    .lang-tabs button {
+      padding: 8px 24px;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      background: transparent;
+      color: var(--muted);
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: all 0.2s;
+    }
+    .lang-tabs button.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .content { display: none; max-width: 760px; margin: 0 auto; padding: 40px 24px 80px; }
+    .content.active { display: block; }
+    h2 {
+      font-size: 1.3rem;
+      color: #fff;
+      margin: 36px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2:first-of-type { margin-top: 0; }
+    p { margin-bottom: 12px; color: var(--text); }
+    ul { margin: 8px 0 16px 20px; }
+    li { margin-bottom: 6px; }
+    .badge {
+      display: inline-block;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 10px;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .back-link {
+      display: inline-block;
+      margin: 20px 24px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1><span>Erik</span> — TV & Film Takip</h1>
+  <p>Kullanım Koşulları / Terms of Service</p>
+</header>
+
+<div class="lang-tabs">
+  <button class="active" onclick="switchLang('tr')">Türkçe</button>
+  <button onclick="switchLang('en')">English</button>
+</div>
+
+<!-- ==================== TÜRKÇE ==================== -->
+<div id="tr" class="content active">
+  <a class="back-link" href="index.html">← Gizlilik Politikası</a>
+  <span class="badge">Son güncelleme: 4 Aralık 2024</span>
+
+  <h2>1. Kabul</h2>
+  <p>Erik uygulamasını indirerek veya kullanarak bu Kullanım Koşulları'nı kabul etmiş olursunuz. Kabul etmiyorsanız uygulamayı kullanmayınız.</p>
+
+  <h2>2. Hizmet Tanımı</h2>
+  <p>Erik, kullanıcıların dizi ve film takibi yapmasına, inceleme yazmasına ve diğer kullanıcılarla etkileşime geçmesine olanak tanıyan bir mobil uygulamadır. Uygulamayı geliştiren ve işleten Riricho'dur.</p>
+
+  <h2>3. Hesap Koşulları</h2>
+  <ul>
+    <li>Hesap açmak için en az 13 yaşında olmanız gerekmektedir.</li>
+    <li>Hesap bilgilerinizin gizliliğinden siz sorumlusunuz.</li>
+    <li>Her kullanıcı yalnızca bir hesap açabilir.</li>
+    <li>Hesabınızı başkasına devredemezsiniz.</li>
+  </ul>
+
+  <h2>4. Kabul Edilemez Kullanım</h2>
+  <p>Aşağıdaki davranışlar yasaktır:</p>
+  <ul>
+    <li>Başkalarına yönelik taciz, tehdit veya nefret söylemi içeren içerik paylaşmak</li>
+    <li>Telif hakkı ihlali oluşturan içerik yayımlamak</li>
+    <li>Spam, bot veya otomatik hesap oluşturmak</li>
+    <li>Uygulamayı tersine mühendislik ile analiz etmek</li>
+    <li>Başka kullanıcıların hesaplarına izinsiz erişmeye çalışmak</li>
+    <li>Yanıltıcı veya sahte bilgi yaymak</li>
+  </ul>
+
+  <h2>5. Kullanıcı İçeriği</h2>
+  <p>Uygulamada paylaştığınız incelemeler, puanlar ve listeler size aittir. Ancak bu içerikleri uygulama içinde göstermemiz, depolamamız ve dağıtmamız için bize ücretsiz, dünya genelinde, devredilebilir bir lisans vermiş olursunuz.</p>
+  <p>Yasadışı, zararlı veya başkalarının haklarını ihlal eden içerik paylaşmaktan kaçının. Bu tür içerikleri önceden bildirim yapmaksızın kaldırma hakkımızı saklı tutarız.</p>
+
+  <h2>6. Fikri Mülkiyet</h2>
+  <p>Erik markası, uygulama tasarımı ve kodu Riricho'ya aittir. Dizi/film verileri TVMaze ve Trakt'tan lisanslı olarak alınmaktadır. Bu verileri izinsiz olarak kopyalayamaz veya dağıtamazsınız.</p>
+
+  <h2>7. Premium Abonelik</h2>
+  <ul>
+    <li>Premium abonelik Google Play üzerinden satın alınır ve Google Play ödeme koşullarına tabidir.</li>
+    <li>Abonelikler, iptal edilmediği sürece otomatik olarak yenilenir.</li>
+    <li>İptal işlemi Google Play Abonelikler sayfasından yapılabilir.</li>
+    <li>Dijital içerik niteliğinde olduğundan, yasal istisnalar dışında iade yapılmamaktadır.</li>
+  </ul>
+
+  <h2>8. Hizmetin Kesintiye Uğraması</h2>
+  <p>Uygulamayı "olduğu gibi" sunmaktayız. Hizmet kesintileri, veri kayıpları veya teknik hatalar nedeniyle oluşabilecek zararlardan sorumlu tutulamayız. Uygulamayı önceden bildirim yapmaksızın değiştirebilir, askıya alabilir veya sonlandırabiliriz.</p>
+
+  <h2>9. Hesap Askıya Alma</h2>
+  <p>Bu koşulları ihlal eden kullanıcıların hesaplarını uyarı yapmaksızın askıya alma veya silme hakkımızı saklı tutarız.</p>
+
+  <h2>10. Sorumluluk Sınırlaması</h2>
+  <p>Yürürlükteki yasaların izin verdiği ölçüde, Riricho uygulamanın kullanımından doğan dolaylı, arızi veya özel zararlardan sorumlu değildir.</p>
+
+  <h2>11. Değişiklikler</h2>
+  <p>Bu koşulları zaman zaman güncelleyebiliriz. Önemli değişiklikler uygulama içi bildirimle duyurulacaktır. Değişikliklerden sonra uygulamayı kullanmaya devam etmeniz, yeni koşulları kabul ettiğiniz anlamına gelir.</p>
+
+  <h2>12. Uygulanacak Hukuk</h2>
+  <p>Bu koşullar Türkiye Cumhuriyeti hukukuna tabidir.</p>
+
+  <h2>13. İletişim</h2>
+  <p>Sorularınız için: <a href="mailto:berkexterzi@gmail.com">berkexterzi@gmail.com</a></p>
+</div>
+
+<!-- ==================== ENGLISH ==================== -->
+<div id="en" class="content">
+  <a class="back-link" href="index.html">← Privacy Policy</a>
+  <span class="badge">Last updated: December 4, 2024</span>
+
+  <h2>1. Acceptance</h2>
+  <p>By downloading or using the Erik app, you agree to these Terms of Service. If you do not agree, please do not use the app.</p>
+
+  <h2>2. Description of Service</h2>
+  <p>Erik is a mobile application that allows users to track TV shows and movies, write reviews, and interact with other users. The app is developed and operated by Riricho.</p>
+
+  <h2>3. Account Terms</h2>
+  <ul>
+    <li>You must be at least 13 years old to create an account.</li>
+    <li>You are responsible for maintaining the confidentiality of your account credentials.</li>
+    <li>Each user may only create one account.</li>
+    <li>You may not transfer your account to another person.</li>
+  </ul>
+
+  <h2>4. Prohibited Use</h2>
+  <p>The following behaviors are prohibited:</p>
+  <ul>
+    <li>Posting content that harasses, threatens, or constitutes hate speech against others</li>
+    <li>Publishing content that infringes copyright</li>
+    <li>Creating spam, bot, or automated accounts</li>
+    <li>Reverse engineering the application</li>
+    <li>Attempting to access other users' accounts without authorization</li>
+    <li>Spreading misleading or false information</li>
+  </ul>
+
+  <h2>5. User Content</h2>
+  <p>Reviews, ratings, and lists you share in the app belong to you. However, by posting content, you grant us a free, worldwide, transferable license to display, store, and distribute that content within the app.</p>
+  <p>Do not post content that is illegal, harmful, or infringes on others' rights. We reserve the right to remove such content without prior notice.</p>
+
+  <h2>6. Intellectual Property</h2>
+  <p>The Erik brand, app design, and code are owned by Riricho. Show and movie data is licensed from TVMaze and Trakt. You may not copy or distribute this data without permission.</p>
+
+  <h2>7. Premium Subscription</h2>
+  <ul>
+    <li>Premium subscriptions are purchased through Google Play and are subject to Google Play's payment terms.</li>
+    <li>Subscriptions renew automatically unless cancelled.</li>
+    <li>Cancellation can be done through the Google Play Subscriptions page.</li>
+    <li>As digital content, refunds are not provided except as required by applicable law.</li>
+  </ul>
+
+  <h2>8. Service Availability</h2>
+  <p>We provide the app "as is." We are not liable for damages resulting from service interruptions, data loss, or technical errors. We may modify, suspend, or discontinue the app without prior notice.</p>
+
+  <h2>9. Account Suspension</h2>
+  <p>We reserve the right to suspend or delete accounts that violate these terms without warning.</p>
+
+  <h2>10. Limitation of Liability</h2>
+  <p>To the extent permitted by applicable law, Riricho is not liable for indirect, incidental, or special damages arising from the use of the app.</p>
+
+  <h2>11. Changes</h2>
+  <p>We may update these terms from time to time. Significant changes will be announced via in-app notification. Continued use of the app after changes constitutes acceptance of the new terms.</p>
+
+  <h2>12. Governing Law</h2>
+  <p>These terms are governed by the laws of the Republic of Turkey.</p>
+
+  <h2>13. Contact</h2>
+  <p>For questions: <a href="mailto:berkexterzi@gmail.com">berkexterzi@gmail.com</a></p>
+</div>
+
+<footer>
+  &copy; 2024 Riricho. All rights reserved.
+</footer>
+
+<script>
+  function switchLang(lang) {
+    document.querySelectorAll('.content').forEach(el => el.classList.remove('active'));
+    document.querySelectorAll('.lang-tabs button').forEach(el => el.classList.remove('active'));
+    document.getElementById(lang).classList.add('active');
+    event.target.classList.add('active');
+  }
+</script>
+
+</body>
+</html>
